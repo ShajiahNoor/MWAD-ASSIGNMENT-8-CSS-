@@ -1,0 +1,707 @@
+/* MOBILE HAMBURGER */
+
+@media (max-width: 767px) {
+
+    .navbar .container {
+        position: relative;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 22px 0 10px;
+        background-color: var(--white);
+    }
+
+    #menu-toggle:checked ~ .nav-menu {
+        display: flex;
+    }
+
+    .nav-links {
+        width: 100%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .nav-btn {
+        display: inline-block;
+    }
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLET
+===================================== */
+
+@media (max-width: 1024px) {
+
+    .container {
+        width: 90%;
+    }
+
+    /* HERO */
+    .hero-container {
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 55%;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        width: 42%;
+    }
+
+    /* DOCTOR */
+    .doctor-container {
+        gap: 35px;
+    }
+
+    .doctor-frame {
+        width: 260px;
+    }
+
+    /* GRIDS */
+    .services-container,
+    .departments-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-container::before {
+        display: none;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .blog-container {
+        width: 90%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* TESTIMONIALS */
+    .testimonial-card {
+        flex: 0 0 calc((100% - 25px) / 2);
+    }
+
+    #slide2:checked ~ .testimonial-wrapper .testimonial-container {
+        transform: translateX(calc(-50% - 12.5px));
+    }
+
+    #slide3:checked ~ .testimonial-wrapper .testimonial-container {
+        transform: translateX(calc(-100% - 25px));
+    }
+
+    #slide4:checked ~ .testimonial-wrapper .testimonial-container {
+        transform: translateX(calc(-150% - 37.5px));
+    }
+
+    /* FOOTER */
+    .footer-main {
+        gap: 40px;
+    }
+
+    .footer-links-section {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .footer-information {
+        gap: 18px;
+    }
+
+    .award-card {
+        padding: 12px;
+        gap: 9px;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE
+===================================== */
+
+@media (max-width: 767px) {
+
+    /* GENERAL */
+    .container {
+        width: 90%;
+        max-width: 100%;
+    }
+
+    section {
+        overflow: hidden;
+    }
+
+    /* TOP BAR */
+    .top-bar {
+        padding: 10px 0;
+    }
+
+    .top-bar .container {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .top-left,
+    .top-right {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 15px;
+        text-align: center;
+    }
+
+    .top-left span,
+    .top-right span {
+        font-size: 10px;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        padding: 15px 0;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-btn {
+        padding: 10px 17px;
+    }
+
+    /* HERO */
+    .hero {
+        padding: 55px 0 65px;
+        min-height: auto;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        gap: 35px;
+        width: 90%;
+    }
+
+    .hero-content,
+    .hero-image {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+        line-height: 1.25;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-badges {
+        gap: 8px;
+    }
+
+    .hero-badges span {
+        font-size: 10px;
+        padding: 7px 10px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .hero-btn {
+        padding: 12px 15px;
+    }
+
+    .hero-stats {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero-stats div {
+        padding-right: 12px;
+    }
+
+    .hero-stats h2 {
+        font-size: 22px;
+    }
+
+    .hero-stats span {
+        font-size: 10px;
+    }
+
+    .hero-image {
+        padding: 20px 0;
+    }
+
+    .image-frame {
+        height: 260px;
+    }
+
+    .heart-card {
+        left: 5px;
+    }
+
+    .consult-card {
+        right: 5px;
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+
+    /* EMERGENCY BAR */
+    .emergency-bar .container {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .emergency-text {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* APPOINTMENT */
+    .appointment-section {
+        padding: 45px 0;
+    }
+
+    .appointment-heading h2 {
+        font-size: 28px;
+    }
+
+    .appointment-form {
+        width: 90%;
+        padding: 22px 16px;
+    }
+
+    .appointment-form form {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    /* DOCTOR */
+    .doctor-section {
+        padding: 50px 0;
+    }
+
+    .doctor-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .doctor-image,
+    .doctor-content {
+        width: 100%;
+    }
+
+    .doctor-frame {
+        width: 260px;
+        max-width: 90%;
+        padding: 15px;
+    }
+
+    .doctor-frame img {
+        height: 320px;
+    }
+
+    .doctor-content h2 {
+        font-size: 27px;
+    }
+
+    .doctor-description {
+        font-size: 13px;
+    }
+
+    .doctor-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .doctor-badge {
+        right: 0;
+    }
+
+    /* SECTION HEADINGS */
+    .services-heading h2,
+    .process-heading h2,
+    .departments-heading h2,
+    .testimonials-heading h2,
+    .blog-heading h2,
+    .faq-heading h2,
+    .contact-heading h2 {
+        font-size: 27px;
+    }
+
+    /* SERVICES */
+    .services-section,
+    .process-section,
+    .departments-section,
+    .testimonials-section,
+    .faq-section {
+        padding: 50px 5%;
+    }
+
+    .services-heading,
+    .process-heading,
+    .departments-heading {
+        margin-bottom: 30px;
+    }
+
+    .services-container,
+    .departments-container,
+    .process-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .service-card,
+    .department-card,
+    .process-card {
+        padding: 22px;
+    }
+
+    /* WHY CHOOSE US */
+    .why-choose {
+        padding: 50px 0;
+    }
+
+    .why-heading h2 {
+        font-size: 27px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    /* STATS */
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-item {
+        padding: 15px 8px;
+    }
+
+    .stat-item h2 {
+        font-size: 30px;
+    }
+
+    .stat-item p {
+        font-size: 11px;
+    }
+
+    /* TESTIMONIAL SLIDER */
+    .testimonial-card {
+        flex: 0 0 100%;
+        padding: 22px;
+    }
+
+    #slide2:checked ~ .testimonial-wrapper .testimonial-container {
+        transform: translateX(calc(-100% - 25px));
+    }
+
+    #slide3:checked ~ .testimonial-wrapper .testimonial-container {
+        transform: translateX(calc(-200% - 50px));
+    }
+
+    #slide4:checked ~ .testimonial-wrapper .testimonial-container {
+        transform: translateX(calc(-300% - 75px));
+    }
+
+    /* BLOG */
+    .blog-section {
+        padding: 50px 0;
+    }
+
+    .blog-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* FAQ */
+    .faq-container {
+        padding: 12px 16px;
+    }
+
+    .faq-item summary {
+        font-size: 14px;
+    }
+
+    .faq-item p {
+        font-size: 13px;
+    }
+
+    /* CTA */
+    .cta-section {
+        min-height: auto;
+        padding: 55px 18px;
+    }
+
+    .cta-content h2 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    /* NEWSLETTER */
+    .newsletter-section {
+        padding: 45px 15px;
+    }
+
+    .newsletter-section h2 {
+        font-size: 27px;
+    }
+
+    .newsletter-form {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 auto;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* CONTACT */
+    .contact-section {
+        padding: 50px 15px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .contact-card {
+        width: 100%;
+    }
+
+    .hours-row {
+        flex-wrap: wrap;
+        white-space: normal;
+    }
+
+    /* FOOTER EMERGENCY */
+    .emergency-bar {
+        flex-direction: column;
+        gap: 18px;
+        text-align: center;
+        padding: 22px 15px;
+    }
+
+    .emergency-info {
+        flex-direction: column;
+    }
+
+    .emergency-info h3 {
+        font-size: 16px;
+    }
+
+    .emergency-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .emergency-buttons a {
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* FOOTER MAIN */
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 45px 6%;
+    }
+
+    .newsletter-box {
+        padding: 22px 17px;
+    }
+
+    /* FOOTER LINKS */
+    .footer-links-section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 15px;
+        padding: 40px 6%;
+    }
+
+    .footer-column h4 {
+        font-size: 13px;
+    }
+
+    .footer-column ul li a,
+    .footer-hours span {
+        font-size: 12px;
+    }
+
+    .footer-hours div {
+        flex-wrap: wrap;
+        white-space: normal;
+    }
+
+    /* FINAL FOOTER */
+    .footer-extra {
+        padding: 35px 15px 25px;
+    }
+
+    .footer-gallery,
+    .footer-information {
+        width: 100%;
+    }
+
+    .gallery-images {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-item {
+        height: 140px;
+    }
+
+    .footer-information {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 35px 0;
+    }
+
+    .awards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .award-card {
+        padding: 13px;
+    }
+
+    .article-card {
+        padding: 10px;
+    }
+
+    .footer-copyright-bottom {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-link-row {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .footer-insurance {
+        justify-content: center;
+    }
+
+    .footer-social {
+        flex-wrap: wrap;
+    }
+
+    .floating-heart {
+        right: 15px;
+        bottom: 15px;
+        width: 42px;
+        height: 42px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL MOBILE SCREENS
+===================================== */
+
+@media (max-width: 480px) {
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-stats {
+        gap: 10px;
+    }
+
+    .hero-stats h2 {
+        font-size: 19px;
+    }
+
+    .nav-links {
+        gap: 10px 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .gallery-item {
+        height: 120px;
+    }
+
+    .footer-links-section {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-frame {
+        width: 240px;
+    }
+
+    .appointment-heading h2,
+    .services-heading h2,
+    .process-heading h2,
+    .departments-heading h2,
+    .testimonials-heading h2,
+    .blog-heading h2,
+    .faq-heading h2,
+    .contact-heading h2 {
+        font-size: 25px;
+    }
+
+}
